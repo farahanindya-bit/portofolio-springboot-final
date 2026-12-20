@@ -1,17 +1,18 @@
 package id.ac.cwe.portofolio.service;
 
-import id.ac.cwe.portofolio.model.ContactMessage;
-import id.ac.cwe.portofolio.model.Education;
-import id.ac.cwe.portofolio.model.Profile;
-import id.ac.cwe.portofolio.model.Project;
-import id.ac.cwe.portofolio.model.Skill;
-import org.springframework.stereotype.Service;
-
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 import java.util.concurrent.atomic.AtomicLong;
+
+import org.springframework.stereotype.Service;
+
+import id.ac.cwe.portofolio.model.ContactMessage;
+import id.ac.cwe.portofolio.model.Education;
+import id.ac.cwe.portofolio.model.Profile;
+import id.ac.cwe.portofolio.model.Project;
+import id.ac.cwe.portofolio.model.Skill;
 
 @Service
 public class PortfolioService {
@@ -33,13 +34,16 @@ public class PortfolioService {
                         "Politeknik Kelapa Sawit Citra Widya Edukasi",
                         "D4 Teknologi Rekayasa Perangkat Lunak",
                         "2025 - Sekarang",
-                        "Semester 3 — fokus pada Pemrograman Terapan, arsitektur MVC, Spring Boot, dan RESTful API."
+                        "Menempuh pendidikan di bidang rekayasa perangkat lunak dengan mempelajari dasar-dasar pemrograman, pengembangan aplikasi, perancangan sistem informasi, serta desain UI/UX. Terus mengembangkan keterampilan dalam membangun aplikasi dan memahami proses pengembangan perangkat lunak.."
                 ),
                 new Education(
-                        "SMA/SMK Negeri",
-                        "Rekayasa Perangkat Lunak / IPA",
+                        "SMK Negeri 10 Medan",
+                        "Desain Komuniksi Visual (DKV)",
                         "2022 - 2025",
-                        "Dasar algoritma, pemrograman web, dan pengembangan proyek kelompok berbasis HTML/CSS."
+                        "**SMK Negeri 10 Medan**\\\n" + //
+                                                                "*Desain Komunikasi Visual (DKV) | 2022 – 2025*\n" + //
+                                                                "\n" + //
+                                                                "Mempelajari berbagai bidang kreatif dalam Desain Komunikasi Visual, meliputi fotografi, videografi, tipografi (typography), desain grafis, serta editing foto dan video. Mengembangkan kemampuan dalam komposisi visual, pengolahan gambar, penyuntingan video, dan penyampaian pesan melalui media visual. Selain itu, memperoleh pengalaman dalam mengembangkan ide kreatif menjadi karya visual yang komunikatif, estetis, dan menarik."
                 )
         );
 
@@ -49,13 +53,13 @@ public class PortfolioService {
         // lalu ubah "/images/avatar.svg" menjadi "/images/foto.jpg"
         // =====================================================================
         this.profile = new Profile(
-                "Nama Mahasiswa",
-                "2025010001",
+                "Farah Anindya Zahra",
+                "202515024",
                 "Teknologi Rekayasa Perangkat Lunak",
-                "/images/avatar.svg",
-                "Mahasiswa Politeknik Kelapa Sawit Citra Widya Edukasi yang berfokus membangun aplikasi web modern dengan Spring Boot, arsitektur MVC yang rapi, dan RESTful API yang teruji.",
-                "mahasiswa@cwe.ac.id",
-                "https://github.com/username-anda",
+                "/images/foto.jpeg",
+                "Saya adalah mahasiswa D4 Teknologi Rekayasa Perangkat Lunak yang memiliki ketertarikan pada bidang teknologi, desain, dan pengembangan aplikasi. Memiliki latar belakang Desain Komunikasi Visual serta minat dalam UI/UX Design, pemrograman, dan pengembangan web. Saya senang mempelajari hal baru, mengembangkan kreativitas, dan menciptakan solusi digital yang inovatif serta bermanfaat..",
+                "farahanindya@mhs.cwe.ac.id",
+                "https://github.com/farahanindya-bit",
                 "Bekasi, Jawa Barat, Indonesia",
                 "Membangun aplikasi web yang tidak hanya berjalan baik di backend, tetapi juga terasa tajam dan berkelas di sisi pengguna.",
                 pendidikan
@@ -64,45 +68,45 @@ public class PortfolioService {
         // =====================================================================
         // [EDIT 3] DAFTAR KEAHLIAN (minimal 5 sesuai petunjuk tugas)
         // =====================================================================
-        skills.add(new Skill(1L, "Java & Spring Boot", "Menengah - Mahir", 86,
-                "Merancang backend modular berbasis arsitektur MVC, service layer, dan auto-configuration."));
-        skills.add(new Skill(2L, "RESTful API", "Menengah", 82,
-                "Membangun endpoint CRUD berbasis JSON dengan kode status HTTP yang tepat dan konsisten."));
-        skills.add(new Skill(3L, "Thymeleaf", "Menengah", 80,
-                "Menghubungkan controller Spring Boot dengan template HTML dinamis dan terstruktur."));
-        skills.add(new Skill(4L, "HTML5 & CSS3", "Mahir", 90,
-                "Merancang antarmuka gelap editorial yang responsif, modern, dan nyaman diakses di berbagai layar."));
-        skills.add(new Skill(5L, "Bean Validation", "Menengah", 78,
-                "Menjaga kualitas input API dengan anotasi @NotBlank, @Email, serta penanganan error 400."));
-        skills.add(new Skill(6L, "HTTPie & Git", "Menengah", 80,
-                "Menguji endpoint langsung dari terminal menggunakan HTTPie serta kolaborasi versi lewat GitHub."));
+        skills.add(new Skill(1L, "Graphic Design (Desain Grafis)", "Menengah - Mahir", 86,
+                "Mampu membuat desain visual yang kreatif, menarik, dan komunikatif."));
+        skills.add(new Skill(2L, "UI/UX Design", "Menengah", 82,
+                "Memahami dasar perancangan antarmuka dan pengalaman pengguna aplikasi."));
+        skills.add(new Skill(3L, "Fotografi & Videografi", "Menengah", 80,
+                "Memahami teknik pengambilan foto dan video dengan memperhatikan komposisi visual.."));
+        skills.add(new Skill(4L, "Photo & Video Editing", "Mahir", 90,
+                "Mampu mengolah dan menyunting foto maupun video agar lebih menarik dan informatif.."));
+        skills.add(new Skill(5L, "Programming (Java, HTML & CSS)", "Menengah", 78,
+                "Memahami dasar pemrograman serta pembuatan aplikasi dan halaman web."));
+        skills.add(new Skill(6L, "Creative Thinking (Berpikir Kreatif)", "Menengah", 80,
+                "Mampu mengembangkan ide, menemukan inspirasi, dan menghasilkan solusi kreatif dalam menyelesaikan suatu permasalahan."));
 
         // =====================================================================
         // [EDIT 4] DAFTAR PROYEK (minimal 3 sesuai petunjuk tugas; 4 tampil 2x2)
         // =====================================================================
         projects.add(new Project(
                 projectIdGenerator.getAndIncrement(),
-                "Sistem Inventaris Sawit",
-                "Aplikasi web pencatatan stok Tandan Buah Segar (TBS), pupuk, dan distribusi panen berbasis MVC.",
-                "Spring Boot, Thymeleaf, MySQL"
+                "Sawit Lestari Edu UI/UX Design",
+                "Merancang prototype aplikasi edukasi digital untuk membantu petani kelapa sawit mempelajari praktik budidaya berkelanjutan berdasarkan standar RSPO dan ISPO.",
+                "Figma, UI/UX Design, Prototyping"
         ));
         projects.add(new Project(
                 projectIdGenerator.getAndIncrement(),
-                "API Katalog Produk",
-                "Layanan RESTful CRUD berbasis JSON lengkap dengan validasi data dan dokumentasi pengujian HTTPie.",
-                "Java 21, Spring WebMVC, Validation"
+                "Data Inventory Minimarket",
+                "Mengembangkan aplikasi pengelolaan inventaris minimarket untuk mengelola data barang, staf, stok, serta perhitungan harga menggunakan konsep pemrograman berorientasi objek.",
+                "Java, OOP, File Handling, NetBeans / VS Code."
         ));
         projects.add(new Project(
                 projectIdGenerator.getAndIncrement(),
-                "Portal Absensi Kampus",
-                "Prototipe manajemen presensi mahasiswa dan rekap kehadiran harian yang ringkas dan responsif.",
-                "Spring Boot, CSS Grid, HTML5"
+                "Personal Landing Page",
+                "Membuat halaman web pribadi dengan desain bernuansa pink, ilustrasi kucing, dan animasi interaktif untuk menampilkan identitas secara kreatif.",
+                "HTML, CSS, JavaScript."
         ));
         projects.add(new Project(
                 projectIdGenerator.getAndIncrement(),
-                "Web Portofolio Editorial",
-                "Portofolio pribadi bertema gelap dengan integrasi halaman Thymeleaf, REST API Lab, dan CRUD langsung.",
-                "Spring Boot 4, Thymeleaf, HTTPie"
+                "Aplikasi Prediksi Kebutuhan Pemupukan Kelapa Sawit",
+                "Merancang konsep UI/UX aplikasi yang berfokus pada penyajian informasi dan prediksi kebutuhan pemupukan tanaman kelapa sawit.",
+                "Figma, UI/UX Design, System Design"
         ));
     }
 
