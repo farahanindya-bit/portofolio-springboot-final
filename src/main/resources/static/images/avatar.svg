@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520">
+  <defs>
+    <radialGradient id="crimsonHalo" cx="50%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#9A1F26" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#4A0E13" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#090607" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EDE3D2" stop-opacity="0.34"/>
+      <stop offset="30%" stop-color="#1E1717" stop-opacity="1"/>
+      <stop offset="76%" stop-color="#120D0D" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#DC4A4A" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="coatGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#201818"/>
+      <stop offset="100%" stop-color="#090607"/>
+    </linearGradient>
+    <linearGradient id="skinShade" x1="0%" y1="0%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#DDD0C0"/>
+      <stop offset="55%" stop-color="#A48D7C"/>
+      <stop offset="100%" stop-color="#47312C"/>
+    </linearGradient>
+    <linearGradient id="bottomFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090607" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#090607" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+
+  <rect width="420" height="520" fill="#090607"/>
+  <circle cx="210" cy="212" r="168" fill="url(#crimsonHalo)"/>
+  <circle cx="210" cy="212" r="136" fill="#631419" opacity="0.3" filter="url(#softGlow)"/>
+  <circle cx="210" cy="212" r="146" fill="none" stroke="#DC4A4A" stroke-width="0.7" opacity="0.28"/>
+
+  <!-- Blazer shoulders -->
+  <path d="M46 520 C52 422, 92 368, 162 348 L258 348 C328 368, 368 422, 374 520 Z" fill="url(#coatGrad)"/>
+  <path d="M46 520 C52 422, 92 368, 162 348 L258 348 C328 368, 368 422, 374 520 Z" fill="none" stroke="url(#rimLight)" stroke-width="2" opacity="0.82"/>
+
+  <!-- Turtleneck -->
+  <path d="M165 350 C168 322, 173 308, 178 296 L242 296 C247 308, 252 322, 255 350 Z" fill="#140F0F" stroke="#362424" stroke-width="1"/>
+  <path d="M174 318 C198 325, 222 325, 246 318" fill="none" stroke="#2D1F1F" stroke-width="1.5"/>
+  <path d="M170 333 C198 341, 222 341, 250 333" fill="none" stroke="#2D1F1F" stroke-width="1.5"/>
+
+  <!-- Neck & head -->
+  <path d="M182 252 L238 252 L241 302 C220 310, 200 310, 179 302 Z" fill="url(#skinShade)" opacity="0.9"/>
+  <ellipse cx="210" cy="196" rx="59" ry="72" fill="url(#skinShade)"/>
+
+  <!-- Hair -->
+  <path d="M147 190 C143 132, 176 104, 214 104 C256 104, 281 136, 273 194 C265 166, 248 148, 222 145 C190 142, 164 162, 147 190 Z" fill="#130D0E"/>
+  <path d="M150 175 C158 139, 189 121, 222 123" fill="none" stroke="#EDE3D2" stroke-width="1.2" opacity="0.22"/>
+
+  <!-- Dark editorial glasses -->
+  <rect x="163" y="182" width="41" height="22" rx="6" fill="#0B0708"/>
+  <rect x="216" y="182" width="41" height="22" rx="6" fill="#0B0708"/>
+  <line x1="204" y1="191" x2="216" y2="191" stroke="#3A2828" stroke-width="2.5"/>
+  <line x1="170" y1="187" x2="188" y2="187" stroke="#EDE3D2" stroke-width="1" opacity="0.24"/>
+  <line x1="222" y1="187" x2="240" y2="187" stroke="#EDE3D2" stroke-width="1" opacity="0.24"/>
+
+  <!-- Rim accent -->
+  <path d="M263 190 C267 227, 250 257, 228 266" fill="none" stroke="#DC4A4A" stroke-width="1.8" opacity="0.58"/>
+  <rect y="405" width="420" height="115" fill="url(#bottomFade)"/>
+  <text x="210" y="492" text-anchor="middle" fill="#8E7E78" font-family="sans-serif" font-size="11" letter-spacing="2.4">GANTI DENGAN FOTO ANDA</text>
+</svg>
