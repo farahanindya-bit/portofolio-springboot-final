@@ -319,13 +319,97 @@
             </div>
         </div>
     </section>
+<!-- -------------------- SERTIFIKAT -------------------- -->
+<section id="sertifikat" class="section">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <span class="eyebrow">05 / Sertifikat</span>
+                <h2 class="section-title">Sertifikat &amp; Pencapaian</h2>
+            </div>
+        </div>
+
+        <div class="cert-grid">
+            <button type="button" class="cert-card"
+                data-img="/images/sertifikat/sertif1.png"
+                data-title="Internet Of Things"
+                data-meta="Bisa AI · 2026"
+                data-desc="Sertifikat pelatihan Internet of Things (IoT) yang menunjukkan pemahaman tentang teknologi perangkat terhubung dan penerapannya dalam kehidupan sehari-hari.">
+                <div class="cert-thumb">
+                    <img src="/images/sertifikat/sertif1.png" alt="Internet Of Things" loading="lazy">
+                </div>
+                <div class="cert-info">
+                    <h3>Internet Of Things</h3>
+                    <p>Bisa AI · 2026</p>
+                </div>
+            </button>
+
+            <button type="button" class="cert-card"
+                data-img="/images/sertifikat/sertif2.png"
+                data-title="Artifical Intelligence"
+                data-meta="Penyelenggara · 2026"
+                data-desc="Sertifikat pelatihan Artificial Intelligence (AI) yang menunjukkan pemahaman dasar tentang kecerdasan buatan dan penerapannya dalam berbagai bidang teknologi.">
+                <div class="cert-thumb">
+                    <img src="/images/sertifikat/sertif2.png" alt="Artifical Intelligence" loading="lazy">
+                </div>
+                <div class="cert-info">
+                    <h3>Artifical Intelligence</h3>
+                    <p>Bisa AI · 2026</p>
+                </div>
+            </button>
+
+            <button type="button" class="cert-card"
+                data-img="/images/sertifikat/sertif3.png"
+                data-title="Cloud Computing"
+                data-meta="Bisa AI · 2026"
+                data-desc="Sertifikat pelatihan Cloud Computing yang menunjukkan pemahaman tentang teknologi komputasi awan untuk penyimpanan, pengelolaan, dan pengolahan data secara online.">
+                <div class="cert-thumb">
+                    <img src="/images/sertifikat/sertif3.png" alt="Cloud Computing" loading="lazy">
+                </div>
+                <div class="cert-info">
+                    <h3>Cloud Computing</h3>
+                    <p>Bisa AI · 2026</p>
+                </div>
+            </button>
+
+            <button type="button" class="cert-card"
+                data-img="/images/sertifikat/sertif4.png"
+                data-title="Machine Learning dengan Learn Python"
+                data-meta="Bisa AI · 2026"
+                data-desc="Sertifikat pelatihan Machine Learning dengan Python yang menunjukkan pemahaman dasar tentang pemrograman Python dan penerapannya dalam pengembangan sistem pembelajaran mesin.">
+                <div class="cert-thumb">
+                    <img src="/images/sertifikat/sertif4.png" alt="Machine Learning dengan Learn Python" loading="lazy">
+                </div>
+                <div class="cert-info">
+                    <h3>Machine Learning dengan Learn Python</h3>
+                    <p>Bisa AI · 2026</p>
+                </div>
+            </button>
+
+            <button type="button" class="cert-card"
+                data-img="/images/sertifikat/sertif5.png"
+                data-title="Basic Excel"
+                data-meta="Bisa AI · 2026"
+                data-desc="Sertifikat pelatihan Basic Excel yang menunjukkan kemampuan dasar dalam mengolah data, menggunakan rumus, dan mengelola spreadsheet di Microsoft Excel.">
+                <div class="cert-thumb">
+                    <img src="/images/sertifikat/sertif5.png" alt="Basic Excel" loading="lazy">
+                </div>
+                <div class="cert-info">
+                    <h3>Basic Excel</h3>
+                    <p>Bisa AI · 2026</p>
+                </div>
+            </button>
+        </div>
+    </div>
+</section>
+
 
     <!-- ==================== KONTAK ==================== -->
     <section id="kontak" class="section contact-section">
         <div class="container">
             <div class="section-head reveal">
                 <div>
-                    <span class="eyebrow">05 / Kolaborasi</span>
+                    <span class="eyebrow">06 / Kolaborasi</span>
                     <h2 class="section-title">Mari Terhubung</h2>
                 </div>
             </div>
@@ -335,11 +419,11 @@
                     <p class="contact-lead">Terbuka untuk diskusi proyek, pengembangan backend Spring Boot, maupun kolaborasi tim.</p>
 
                     <div class="contact-links">
-                        <button type="button" class="contact-row" id="copyEmailBtn" th:attr="data-email=${profile.email}">
-                            <span class="row-label">Email</span>
-                            <span class="row-value" th:text="${profile.email}">email@cwe.ac.id</span>
-                            <span class="row-action">Salin</span>
-                        </button>
+                   <a class="contact-row" th:href="'mailto:' + ${profile.email}">
+                    <span class="row-label">Email</span>
+                    <span class="row-value" th:text="${profile.email}">email@cwe.ac.id</span>
+                    <span class="row-action">&nearr;</span>
+                    </a>
                         <a class="contact-row" th:href="${profile.githubUrl}" target="_blank" rel="noopener">
                             <span class="row-label">GitHub</span>
                             <span class="row-value" th:text="${profile.githubUrl}">https://github.com/</span>
@@ -415,7 +499,10 @@
             </div>
             <p class="modal-desc" id="detailDesc"></p>
             <div class="modal-tech" id="detailTech"></div>
-            <pre class="json-box" id="detailJson"></pre>
+           <details style="margin: 0.75rem 0 1.25rem;">
+    <summary style="cursor: pointer; font-size: 0.8rem; opacity: 0.75;">Lihat respons JSON (API)</summary>
+    <pre class="json-box" id="detailJson" style="margin-top: 0.5rem;"></pre>
+</details>
             <div class="modal-actions">
                 <button type="button" class="btn btn-outline" id="btnEditMode">Edit (PUT)</button>
                 <button type="button" class="btn btn-danger" id="btnDeleteProject">Hapus (DELETE)</button>
@@ -494,5 +581,60 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script th:src="@{/js/app.js}"></script>
+<div class="cert-modal" id="certModal" hidden>
+    <div class="cert-modal-card" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+        <button type="button" class="cert-modal-close" id="certModalClose" aria-label="Tutup">&times;</button>
+        <div class="cert-modal-media">
+            <img id="certModalImg" src="" alt="Foto sertifikat">
+        </div>
+        <div class="cert-modal-body">
+            <p class="cert-modal-meta" id="certModalMeta"></p>
+            <h3 id="certModalTitle"></h3>
+            <p class="cert-modal-desc" id="certModalDesc"></p>
+        </div>
+    </div>
+</div>
+<script>
+(() => {
+    const modal = document.getElementById('certModal');
+    const modalImg = document.getElementById('certModalImg');
+    const modalMeta = document.getElementById('certModalMeta');
+    const modalTitle = document.getElementById('certModalTitle');
+    const modalDesc = document.getElementById('certModalDesc');
+    const closeBtn = document.getElementById('certModalClose');
+
+    if (!modal || !closeBtn) return;
+
+    function openCert(card) {
+        modalImg.src = card.dataset.img || '';
+        modalImg.alt = card.dataset.title || 'Foto sertifikat';
+        modalMeta.textContent = card.dataset.meta || '';
+        modalTitle.textContent = card.dataset.title || '';
+        modalDesc.textContent = card.dataset.desc || '';
+        modal.hidden = false;
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeCert() {
+        modal.hidden = true;
+        modalImg.src = '';
+        document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.cert-card').forEach((card) => {
+        card.addEventListener('click', () => openCert(card));
+    });
+
+    closeBtn.addEventListener('click', closeCert);
+
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeCert();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.hidden) closeCert();
+    });
+})();
+</script>
 </body>
 </html>

@@ -271,6 +271,7 @@
 
     document.getElementById('btnDeleteProject').addEventListener('click', async () => {
         if (!currentProject) return;
+        if (!confirm(`Yakin ingin menghapus "${currentProject.judul}"?`)) return;
         try {
             const res = await fetch(`/api/projects/${currentProject.id}`, { method: 'DELETE' });
             if (res.status === 204) {

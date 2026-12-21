@@ -27,7 +27,7 @@ public class PortfolioService {
 
     public PortfolioService() {
         // =====================================================================
-        // [EDIT 1] RIWAYAT PENDIDIKAN — ganti dengan riwayat pendidikan Anda
+        // RIWAYAT PENDIDIKAN — ganti dengan riwayat pendidikan
         // =====================================================================
         List<Education> pendidikan = List.of(
                 new Education(
@@ -36,19 +36,16 @@ public class PortfolioService {
                         "2025 - Sekarang",
                         "Menempuh pendidikan di bidang rekayasa perangkat lunak dengan mempelajari dasar-dasar pemrograman, pengembangan aplikasi, perancangan sistem informasi, serta desain UI/UX. Terus mengembangkan keterampilan dalam membangun aplikasi dan memahami proses pengembangan perangkat lunak.."
                 ),
-                new Education(
-                        "SMK Negeri 10 Medan",
-                        "Desain Komuniksi Visual (DKV)",
-                        "2022 - 2025",
-                        "**SMK Negeri 10 Medan**\\\n" + //
-                                                                "*Desain Komunikasi Visual (DKV) | 2022 – 2025*\n" + //
-                                                                "\n" + //
-                                                                "Mempelajari berbagai bidang kreatif dalam Desain Komunikasi Visual, meliputi fotografi, videografi, tipografi (typography), desain grafis, serta editing foto dan video. Mengembangkan kemampuan dalam komposisi visual, pengolahan gambar, penyuntingan video, dan penyampaian pesan melalui media visual. Selain itu, memperoleh pengalaman dalam mengembangkan ide kreatif menjadi karya visual yang komunikatif, estetis, dan menarik."
-                )
+               new Education(
+        "SMK Negeri 10 Medan",
+        "Desain Komunikasi Visual (DKV)",
+        "2022 - 2025",
+        "Mempelajari berbagai bidang kreatif dalam Desain Komunikasi Visual, meliputi fotografi, videografi, tipografi (typography), desain grafis, serta editing foto dan video. Mengembangkan kemampuan dalam komposisi visual, pengolahan gambar, penyuntingan video, dan penyampaian pesan melalui media visual. Selain itu, memperoleh pengalaman dalam mengembangkan ide kreatif menjadi karya visual yang komunikatif, estetis, dan menarik."
+)
         );
 
         // =====================================================================
-        // [EDIT 2] PROFIL PRIBADI — ganti Nama, NIM, Prodi, Foto, Email, GitHub
+        //  PROFIL PRIBADI — ganti Nama, NIM, Prodi, Foto, Email, GitHub
         // Jika memakai foto asli: simpan di src/main/resources/static/images/foto.jpg
         // lalu ubah "/images/avatar.svg" menjadi "/images/foto.jpg"
         // =====================================================================
@@ -66,7 +63,7 @@ public class PortfolioService {
         );
 
         // =====================================================================
-        // [EDIT 3] DAFTAR KEAHLIAN (minimal 5 sesuai petunjuk tugas)
+        //  DAFTAR KEAHLIAN (minimal 5 sesuai petunjuk tugas)
         // =====================================================================
         skills.add(new Skill(1L, "Graphic Design (Desain Grafis)", "Menengah - Mahir", 86,
                 "Mampu membuat desain visual yang kreatif, menarik, dan komunikatif."));
@@ -82,7 +79,7 @@ public class PortfolioService {
                 "Mampu mengembangkan ide, menemukan inspirasi, dan menghasilkan solusi kreatif dalam menyelesaikan suatu permasalahan."));
 
         // =====================================================================
-        // [EDIT 4] DAFTAR PROYEK (minimal 3 sesuai petunjuk tugas; 4 tampil 2x2)
+        //  DAFTAR PROYEK (minimal 3 sesuai petunjuk tugas; 4 tampil 2x2)
         // =====================================================================
         projects.add(new Project(
                 projectIdGenerator.getAndIncrement(),
